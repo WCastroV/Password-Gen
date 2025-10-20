@@ -1,0 +1,15 @@
+# Password Genarator
+This is very simple program to make a safe passwords
+- Loops
+- Lists
+- Functions 
+- Randomization
+
+## Features 
+- Generates passwords of of the len the use pick 
+- Uses uppercase, lowercase, numbers, and symbols  
+- Simple command-line interface  
+- Easy to customize and expand 
+
+## How to Run
+open your bash(cmd) navigate where the game is using cd .... once you are in the directory where the game is use py or python(version installed) password_generator.py
